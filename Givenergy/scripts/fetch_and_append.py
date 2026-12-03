@@ -12,6 +12,7 @@ same approach as the Monnit pipeline's MessageDate high-water mark.
 import json
 import os
 import sys
+import time
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -27,6 +28,8 @@ INVERTER_SERIAL = "ED2052G003"
 ENERGY_FLOWS_PATH = f"v1/inverter/{INVERTER_SERIAL}/energy-flows"
 REQUEST_TIMEOUT = 30
 CHUNK_DAYS = 7  # cheap insurance against oversized-range errors, even though the API may tolerate large ranges
+RETRY_BACKOFF_SECONDS = [30, 60, 120]  # waits between attempts on 429/5xx (so 4 attempts in all)
+MAX_RETRY_WAIT = 300  # cap on a server-supplied Retry-After, to keep the job bounded
 
 # The API returns each interval's `data` as an object keyed by string indices
 # ("0".."6"), not named flow keys - confirmed against a real response, and
@@ -91,20 +94,35 @@ def fetch_chunk(bearer_token, start_date, end_date):
     """Fetch one date-range chunk. Returns a list of interval dicts, or an
     empty list if the response isn't the expected shape (logged, not raised) -
     same defensive-skip approach as the Monnit gateway's oversized-range errors."""
-    resp = requests.post(
-        f"{API_BASE}/{ENERGY_FLOWS_PATH}",
-        params={
-            "start_time": start_date.isoformat(),
-            "end_time": end_date.isoformat(),
-            "grouping": 0,
-        },
-        headers={
-            "Accept": "application/json",
-            "Content-Type": "application/json",
-            "Authorization": f"Bearer {bearer_token}",
-        },
-        timeout=REQUEST_TIMEOUT,
-    )
+    # GivEnergy rate-limits with 429 even for a single daily request (seen
+    # 2026-12-03, which failed the whole run). Retry 429 and 5xx a few times,
+    # honouring Retry-After when present, before letting raise_for_status fail.
+    for attempt, backoff in enumerate(RETRY_BACKOFF_SECONDS + [None], start=1):
+        resp = requests.post(
+            f"{API_BASE}/{ENERGY_FLOWS_PATH}",
+            params={
+                "start_time": start_date.isoformat(),
+                "end_time": end_date.isoformat(),
+                "grouping": 0,
+            },
+            headers={
+                "Accept": "application/json",
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {bearer_token}",
+            },
+            timeout=REQUEST_TIMEOUT,
+        )
+        retryable = resp.status_code == 429 or resp.status_code >= 500
+        if not retryable or backoff is None:
+            break
+        retry_after = resp.headers.get("Retry-After", "")
+        wait = min(int(retry_after), MAX_RETRY_WAIT) if retry_after.isdigit() else backoff
+        print(
+            f"::warning::Givenergy API returned {resp.status_code} for {start_date}..{end_date} "
+            f"(attempt {attempt}); retrying in {wait}s",
+            file=sys.stderr,
+        )
+        time.sleep(wait)
     resp.raise_for_status()
     payload = resp.json()
     # The API wraps `data` as an object keyed by string indices ("0", "1", ...)
