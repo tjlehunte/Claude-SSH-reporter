@@ -1,7 +1,7 @@
 {
-  "report_label": "2026-12-14_to_2026-12-20",
-  "window_start": "2026-12-14 00:00:00",
-  "window_end": "2026-12-20 23:50:00",
+  "report_label": "2026-12-21_to_2026-12-27",
+  "window_start": "2026-12-21 00:00:00",
+  "window_end": "2026-12-27 23:50:00",
   "rooms": [
     "Bed 1",
     "Bed 2",
@@ -21,119 +21,119 @@
     "Outside"
   ],
   "avg_temperature_by_room": {
-    "Bed 1": 20.1,
-    "Bed 2": 19.4,
-    "Bed 3": 20.3,
-    "Dining": 20.4,
-    "Ensuite": 19.4,
-    "Hall": 19.9,
-    "Kitchen": 21.8,
-    "Landing": 20.0,
-    "Loft 1": 9.9,
-    "Loft 2": 9.8,
-    "Lounge": 19.6,
-    "Network": 21.7,
-    "Outside": 8.5,
-    "Study": 19.3,
-    "Toilet down": 20.1,
-    "Toilet up": 19.5
+    "Bed 1": 19.6,
+    "Bed 2": 19.0,
+    "Bed 3": 19.9,
+    "Dining": 20.2,
+    "Ensuite": 18.8,
+    "Hall": 19.6,
+    "Kitchen": 21.6,
+    "Landing": 19.6,
+    "Loft 1": 9.5,
+    "Loft 2": 9.5,
+    "Lounge": 19.3,
+    "Network": 21.3,
+    "Outside": 8.6,
+    "Study": 18.9,
+    "Toilet down": 20.2,
+    "Toilet up": 19.0
   },
   "avg_humidity_by_room": {
-    "Bed 1": 49.0,
-    "Bed 2": 50.6,
-    "Bed 3": 50.6,
-    "Dining": 48.5,
-    "Ensuite": 51.0,
-    "Hall": 51.0,
-    "Kitchen": 46.3,
-    "Landing": 49.7,
-    "Loft 1": 79.7,
-    "Loft 2": 81.3,
-    "Lounge": 51.5,
-    "Network": 44.0,
-    "Outside": 92.0,
-    "Study": 50.6,
-    "Toilet down": 48.9,
-    "Toilet up": 51.0
+    "Bed 1": 48.1,
+    "Bed 2": 49.7,
+    "Bed 3": 49.7,
+    "Dining": 47.3,
+    "Ensuite": 50.1,
+    "Hall": 49.9,
+    "Kitchen": 45.1,
+    "Landing": 48.8,
+    "Loft 1": 81.2,
+    "Loft 2": 82.4,
+    "Lounge": 50.3,
+    "Network": 43.1,
+    "Outside": 92.8,
+    "Study": 49.7,
+    "Toilet down": 46.9,
+    "Toilet up": 50.3
   },
   "worst_condensation_margin_by_room": {
-    "Bed 1": 9.5,
-    "Bed 2": 9.3,
-    "Bed 3": 9.1,
-    "Dining": 9.5,
-    "Ensuite": 8.4,
-    "Hall": 8.7,
-    "Kitchen": 10.1,
-    "Landing": 9.2,
-    "Loft 1": 2.4,
-    "Loft 2": 2.1,
-    "Lounge": 3.9,
-    "Network": 11.4,
-    "Outside": 0.0,
-    "Study": 8.6,
-    "Toilet down": 9.5,
-    "Toilet up": 8.9
+    "Bed 1": 9.8,
+    "Bed 2": 9.5,
+    "Bed 3": 9.6,
+    "Dining": 9.9,
+    "Ensuite": 9.3,
+    "Hall": 9.2,
+    "Kitchen": 11.1,
+    "Landing": 9.7,
+    "Loft 1": 2.0,
+    "Loft 2": 1.9,
+    "Lounge": 9.4,
+    "Network": 11.8,
+    "Outside": -0.0,
+    "Study": 9.2,
+    "Toilet down": 10.1,
+    "Toilet up": 9.3
   },
-  "mean_temperature_c": 20.1,
-  "mean_humidity_pct": 49.4,
+  "mean_temperature_c": 19.8,
+  "mean_humidity_pct": 48.4,
   "daily_mean_temperature_indoor": [
     {
-      "date": "2026-12-14",
-      "value": 20.7
+      "date": "2026-12-21",
+      "value": 19.8
     },
     {
-      "date": "2026-12-15",
-      "value": 20.3
+      "date": "2026-12-22",
+      "value": 19.8
     },
     {
-      "date": "2026-12-16",
-      "value": 20.2
+      "date": "2026-12-23",
+      "value": 19.7
     },
     {
-      "date": "2026-12-17",
-      "value": 20.0
+      "date": "2026-12-24",
+      "value": 19.7
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-25",
+      "value": 19.8
+    },
+    {
+      "date": "2026-12-26",
       "value": 19.9
     },
     {
-      "date": "2026-12-19",
-      "value": 20.0
-    },
-    {
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "value": 19.8
     }
   ],
   "daily_mean_humidity_indoor": [
     {
-      "date": "2026-12-14",
-      "value": 49.7
+      "date": "2026-12-21",
+      "value": 45.9
     },
     {
-      "date": "2026-12-15",
-      "value": 52.8
+      "date": "2026-12-22",
+      "value": 45.7
     },
     {
-      "date": "2026-12-16",
-      "value": 51.6
+      "date": "2026-12-23",
+      "value": 46.9
     },
     {
-      "date": "2026-12-17",
-      "value": 48.2
+      "date": "2026-12-24",
+      "value": 49.5
     },
     {
-      "date": "2026-12-18",
-      "value": 48.6
+      "date": "2026-12-25",
+      "value": 51.9
     },
     {
-      "date": "2026-12-19",
-      "value": 48.0
+      "date": "2026-12-26",
+      "value": 52.9
     },
     {
-      "date": "2026-12-20",
-      "value": 46.6
+      "date": "2026-12-27",
+      "value": 49.2
     }
   ],
   "comfort_standard": {
@@ -147,194 +147,138 @@
   },
   "thermal_comfort_ranking": [
     {
-      "room": "Dining",
-      "avg_temperature": 20.4,
+      "room": "Kitchen",
+      "avg_temperature": 21.6,
       "target_temperature": 21.0,
-      "avg_humidity": 48.5,
-      "comfort_score": 0.6
+      "avg_humidity": 45.1,
+      "comfort_score": 0.62
     },
     {
-      "room": "Kitchen",
-      "avg_temperature": 21.8,
+      "room": "Dining",
+      "avg_temperature": 20.2,
       "target_temperature": 21.0,
-      "avg_humidity": 46.3,
+      "avg_humidity": 47.3,
       "comfort_score": 0.8
     },
     {
       "room": "Toilet down",
-      "avg_temperature": 20.1,
+      "avg_temperature": 20.2,
       "target_temperature": 21.0,
-      "avg_humidity": 48.9,
-      "comfort_score": 0.92
+      "avg_humidity": 46.9,
+      "comfort_score": 0.85
     },
     {
-      "room": "Landing",
-      "avg_temperature": 20.0,
-      "target_temperature": 21.0,
+      "room": "Bed 2",
+      "avg_temperature": 19.0,
+      "target_temperature": 18.0,
       "avg_humidity": 49.7,
       "comfort_score": 1.0
     },
     {
       "room": "Hall",
-      "avg_temperature": 19.9,
+      "avg_temperature": 19.6,
       "target_temperature": 21.0,
-      "avg_humidity": 51.0,
-      "comfort_score": 1.14
+      "avg_humidity": 49.9,
+      "comfort_score": 1.4
+    },
+    {
+      "room": "Landing",
+      "avg_temperature": 19.6,
+      "target_temperature": 21.0,
+      "avg_humidity": 48.8,
+      "comfort_score": 1.4
+    },
+    {
+      "room": "Bed 1",
+      "avg_temperature": 19.6,
+      "target_temperature": 18.0,
+      "avg_humidity": 48.1,
+      "comfort_score": 1.62
     },
     {
       "room": "Lounge",
-      "avg_temperature": 19.6,
-      "target_temperature": 21.0,
-      "avg_humidity": 51.5,
-      "comfort_score": 1.39
-    },
-    {
-      "room": "Bed 2",
-      "avg_temperature": 19.4,
-      "target_temperature": 18.0,
-      "avg_humidity": 50.6,
-      "comfort_score": 1.42
-    },
-    {
-      "room": "Toilet up",
-      "avg_temperature": 19.5,
-      "target_temperature": 21.0,
-      "avg_humidity": 51.0,
-      "comfort_score": 1.51
-    },
-    {
-      "room": "Ensuite",
-      "avg_temperature": 19.4,
-      "target_temperature": 21.0,
-      "avg_humidity": 51.0,
-      "comfort_score": 1.64
-    },
-    {
-      "room": "Study",
       "avg_temperature": 19.3,
       "target_temperature": 21.0,
-      "avg_humidity": 50.6,
+      "avg_humidity": 50.3,
       "comfort_score": 1.74
     },
     {
-      "room": "Bed 1",
-      "avg_temperature": 20.1,
-      "target_temperature": 18.0,
-      "avg_humidity": 49.0,
-      "comfort_score": 2.06
-    },
-    {
       "room": "Bed 3",
-      "avg_temperature": 20.3,
+      "avg_temperature": 19.9,
       "target_temperature": 18.0,
-      "avg_humidity": 50.6,
-      "comfort_score": 2.32
-    }
-  ],
-  "temperature_swing_events": [
-    {
-      "room": "Lounge",
-      "change": 4.9,
-      "direction": "rise",
-      "from_time": "2026-12-14 11:40:00",
-      "from_value": 15.8,
-      "to_time": "2026-12-14 12:10:00",
-      "to_value": 20.8
+      "avg_humidity": 49.7,
+      "comfort_score": 1.93
     },
     {
-      "room": "Kitchen",
-      "change": -1.7,
-      "direction": "drop",
-      "from_time": "2026-12-14 13:50:00",
-      "from_value": 22.2,
-      "to_time": "2026-12-14 14:20:00",
-      "to_value": 20.5
+      "room": "Toilet up",
+      "avg_temperature": 19.0,
+      "target_temperature": 21.0,
+      "avg_humidity": 50.3,
+      "comfort_score": 2.01
     },
     {
-      "room": "Kitchen",
-      "change": 1.6,
-      "direction": "rise",
-      "from_time": "2026-12-14 14:40:00",
-      "from_value": 20.3,
-      "to_time": "2026-12-14 15:10:00",
-      "to_value": 21.9
+      "room": "Study",
+      "avg_temperature": 18.9,
+      "target_temperature": 21.0,
+      "avg_humidity": 49.7,
+      "comfort_score": 2.11
     },
-    {
-      "room": "Network",
-      "change": 1.6,
-      "direction": "rise",
-      "from_time": "2026-12-14 04:40:00",
-      "from_value": 20.4,
-      "to_time": "2026-12-14 12:00:00",
-      "to_value": 21.9
-    },
-    {
-      "room": "Bed 1",
-      "change": 1.2,
-      "direction": "rise",
-      "from_time": "2026-12-19 10:40:00",
-      "from_value": 20.5,
-      "to_time": "2026-12-19 11:10:00",
-      "to_value": 21.7
-    }
-  ],
-  "humidity_swing_events": [
     {
       "room": "Ensuite",
-      "change": 7.2,
-      "direction": "rise",
-      "from_time": "2026-12-14 15:40:00",
-      "from_value": 51.2,
-      "to_time": "2026-12-14 16:10:00",
-      "to_value": 58.5
+      "avg_temperature": 18.8,
+      "target_temperature": 21.0,
+      "avg_humidity": 50.1,
+      "comfort_score": 2.15
     }
   ],
+  "temperature_swing_events": [],
+  "humidity_swing_events": [],
   "collective_temperature_events": [],
   "collective_humidity_events": [],
   "insights": [
-    "Peak temperature this week: 22.5\u00b0C in Kitchen on 2026-12-14 17:30.",
-    "Lowest temperature this week: 15.8\u00b0C in Lounge on 2026-12-14 11:40.",
-    "Peak humidity this week: 58.5% in Ensuite on 2026-12-14 16:10.",
-    "Lowest humidity this week: 43.2% in Kitchen on 2026-12-20 23:50.",
-    "Mean temperature in the SSH this week was 20.1\u00b0C.",
-    "Mean humidity in the SSH this week was 49.4%."
+    "Peak temperature this week: 22.1\u00b0C in Kitchen on 2026-12-22 10:40.",
+    "Lowest temperature this week: 18.4\u00b0C in Study on 2026-12-22 06:20.",
+    "Peak humidity this week: 55.2% in Hall on 2026-12-26 05:20.",
+    "Lowest humidity this week: 41.7% in Kitchen on 2026-12-22 10:50.",
+    "Mean temperature in the SSH this week was 19.8\u00b0C.",
+    "Mean humidity in the SSH this week was 48.4%."
   ],
   "best_comfort_room": {
-    "room": "Dining",
-    "avg_temperature": 20.4,
+    "room": "Kitchen",
+    "avg_temperature": 21.6,
     "target_temperature": 21.0,
-    "avg_humidity": 48.5,
-    "comfort_score": 0.6
+    "avg_humidity": 45.1,
+    "comfort_score": 0.62
   },
   "worst_comfort_room": {
-    "room": "Bed 3",
-    "avg_temperature": 20.3,
-    "target_temperature": 18.0,
-    "avg_humidity": 50.6,
-    "comfort_score": 2.32
+    "room": "Ensuite",
+    "avg_temperature": 18.8,
+    "target_temperature": 21.0,
+    "avg_humidity": 50.1,
+    "comfort_score": 2.15
   },
   "peak_temperature": {
-    "value": 22.5,
+    "value": 22.1,
     "room": "Kitchen",
-    "timestamp": "2026-12-14 17:30:00"
+    "timestamp": "2026-12-22 10:40:00"
   },
   "lowest_temperature": {
-    "value": 15.8,
-    "room": "Lounge",
-    "timestamp": "2026-12-14 11:40:00"
+    "value": 18.4,
+    "room": "Study",
+    "timestamp": "2026-12-22 06:20:00"
   },
   "peak_humidity": {
-    "value": 58.5,
-    "room": "Ensuite",
-    "timestamp": "2026-12-14 16:10:00"
+    "value": 55.2,
+    "room": "Hall",
+    "timestamp": "2026-12-26 05:20:00"
   },
   "lowest_humidity": {
-    "value": 43.2,
+    "value": 41.7,
     "room": "Kitchen",
-    "timestamp": "2026-12-20 23:50:00"
+    "timestamp": "2026-12-22 10:50:00"
   },
   "tightest_condensation_margin": {
-    "value": 2.1,
+    "value": 1.9,
     "room": "Loft 2"
   }
 }
